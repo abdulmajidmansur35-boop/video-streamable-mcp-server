@@ -13,7 +13,7 @@
     "NODE_ENV": "production",
     "MCP_PUBLIC_URL": "https://video-mcp.abdulmajidmansur35.workers.dev/mcp",
     "MCP_ALLOWED_HOSTS": "video-mcp.abdulmajidmansur35.workers.dev.",
-    "MCP_ALLOWED_ORIGIN_HOSTNAMES": "video-mcp.abdulmajidmansur35.workers.dev,claude.ai,claude.com,abdulmajidmansur35.workers.dev,ai.example.net,agi.example.net,example.org",
+    "MCP_ALLOWED_ORIGIN_HOSTNAMES": "video-mcp.abdulmajidmansur35.workers.dev,claude.ai,claude.com,abdulmajidmansur35.workers.dev",
     "MCP_LEGACY_MODE": "stateless",
     "MCP_MAX_REQUEST_BYTES": "1048576",
     // Every call spends Gemini tokens on GEMINI_API_KEY, so callers need BEARER_TOKEN.
