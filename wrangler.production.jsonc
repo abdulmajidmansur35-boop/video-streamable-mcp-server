@@ -4,7 +4,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "video-mcp",
-  "account_id": "d6885a3f58624b38549945c203727790",
+  "account_id": "d6885a3f58624b38549945c20372779",
   "workers_dev": true,
   // The deploy fails if either secret is missing. Set them with
   // `wrangler secret put NAME --config wrangler.production.jsonc`.
